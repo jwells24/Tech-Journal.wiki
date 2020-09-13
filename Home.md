@@ -2,8 +2,6 @@
 ## Course Journal
 * [[SYS-140]]
 
-* [[Notes]]
-
 
 ***
 
