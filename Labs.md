@@ -1,1 +1,3 @@
 * 9/7/20 - Lab 1 Data Types - In this lab we looked at different data types including binary, hexadecimal, decimal, and ASCII. We then converted some ASCII to Hex and vice versa, and looked at where we can find Hexadecimal on our own computers. 
+
+* 9/14/20 - Week 3 Lab RAM Access - In this lab, we used volatility to extract data from RAM memory. We used commands in volatility to extract data such as files & passwords. We also looked at the list of commands in volatility using vol.exe -h, which provides commands to find an extensive amount of information using volatility. 
