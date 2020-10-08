@@ -1,1 +1,0 @@
-- 9/14/20 - In this lab, we used volatility to extract data from RAM memory. We used commands in volatility to extract data such as files & passwords. We also looked at the list of commands in volatility using vol.exe -h, which provides commands to find an extensive amount of information using volatility.
