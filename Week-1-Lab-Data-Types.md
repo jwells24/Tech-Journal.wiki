@@ -1,0 +1,1 @@
+9/7/20 - In this lab we looked at different data types including binary, hexadecimal, decimal, and ASCII. We then converted some ASCII to Hex and vice versa, and looked at where we can find Hexadecimal on our own computers.
