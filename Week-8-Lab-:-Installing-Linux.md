@@ -1,0 +1,3 @@
+## Installing Linux using VMWare
+
+VMWare is a software accessible through a Champlain Account on 'On the Hub'. In VMWare, using the Workstation 15 pro application, it is simple to create a new virtual machine. For this lab specifically, we went to xubuntu.org and downloaded a xubuntu desktop ISO. This integrates easily with VMWare for a simple install. For this lab, all we needed to do was install Linux, so once the login info was given to VMWare, the ISO is downloaded onto the VM and it's all set.
