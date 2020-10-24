@@ -3,3 +3,4 @@
 * [[ Week 4 Lab : Hard Drives ]] 
 * [[ Week 5 Lab : PC Purchase ]]
 * [[ Week 7 Lab : SysInternals ]]
+* [[ Week 8 Lab : Installing Linux ]]
