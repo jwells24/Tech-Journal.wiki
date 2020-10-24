@@ -2,3 +2,4 @@
 * [[ Week 3 Lab : RAM Access]] 
 * [[ Week 4 Lab : Hard Drives ]] 
 * [[ Week 5 Lab : PC Purchase ]]
+* [[ Week 7 Lab : SysInternals ]]
