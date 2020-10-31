@@ -4,5 +4,5 @@
 * [[ Week 5 Lab : PC Purchase ]]
 * [[ Week 7 Lab : SysInternals ]]
 * [[ Week 8 Lab : Installing Linux ]]
-
+* [[ Week 9 Lab 1 : Exploring Network Tools ]]
 * [[ Week 9 Lab 2 : TCP-view ]]
