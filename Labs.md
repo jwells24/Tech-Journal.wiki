@@ -7,3 +7,4 @@
 * [[ Week 9 Lab 1 : Exploring Network Tools ]]
 * [[ Week 9 Lab 2 : TCP-view ]]
 * [[ Week 10 Lab : Network Ports ]]
+* [[ Week 11 Lab : Automatic Updates]]
