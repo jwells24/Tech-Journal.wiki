@@ -7,3 +7,5 @@
 * [[Oct.24 : Operating Systems 101]]
 
 * [[Nov.1 : Networking]]
+
+* [[Nov.15 : Security]]
