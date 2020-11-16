@@ -18,4 +18,4 @@ A firewall uses security measures to protect a network and computers from threat
 ## Guiding Questions
 1. Booting into safe mode is important because it boots with only the drivers and applications necessary to run the computer, and can allow the user to identify the file or process where malware is located. Can sometimes be the only way to boot a computer infected with malware.  
 2. Windows Defender is the Windows 10 native antivirus. Windows Defender does not all of the features that other products, such as Norton Antivirus have, but it does come for free with Windows 10 and provides a basic defense that can stop some attacks on a computer. 
-3.Sites that curate malicious blacklists benefit society by exposing malicious websites and making people aware of dangerous website. Some negatives to this is that malicious website will know when they are exposed and will quickly change domains.
+3. Sites that curate malicious blacklists benefit society by exposing malicious websites and making people aware of dangerous website. Some negatives to this is that malicious website will know when they are exposed and will quickly change domains.
