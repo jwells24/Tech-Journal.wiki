@@ -8,3 +8,4 @@
 * [[ Week 9 Lab 2 : TCP-view ]]
 * [[ Week 10 Lab : Network Ports ]]
 * [[ Week 11 Lab : Automatic Updates]]
+* [[ Week 12 Lab : Securing Windows ]]
