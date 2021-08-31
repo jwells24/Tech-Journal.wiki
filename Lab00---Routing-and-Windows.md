@@ -1,6 +1,10 @@
 # Key Terms
 
-* 
+* Management Server - A server separate from the Active Directory server, used as a hub for configuring servers on a domain.
+
+* Domain Administrator - A necessary component of a domain, as domain admins are used on new computers to join them to the domain. 
+
+* A & PTR Records - These DNS terms are used to signify records kept in DNS that act as memory of locations on a domain. These records will 'point' you towards a computer or server based on IP address or hostname. 
 
 # Overview of Lab
 
