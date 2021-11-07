@@ -5,3 +5,5 @@
 * [[Lab02 - DHCP]]
 
 * [[Lab03 - Docker]]
+
+* [[Lab05 - CentOS8]]
