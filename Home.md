@@ -1,23 +1,15 @@
-# Jack's Tech Journal
-## Course Journal
+# Jack Wells - Tech Journal
+
+## System Administration Courses
+
 * [[SYS-140]]
 
 * [[SYS-255]]
 
 * [[SYS-265]]
 
+## Computer Security Courses
+
 * [[SEC-350]]
 
-
-***
-
-
-# Topics
-
-
-***
-
-
-
-
-
+## Network Courses
