@@ -1,5 +1,7 @@
-### Using rsyslog
+### rsyslog information and commands
 
-* In order to use rsyslog, we need a system to use as our logging server, in the case we are using a centos VM. Once we have configured the network and system, we need to add the port 514, for both udp and tcp, to the firewall. Make sure these ports are added permanently to the firewall, and reload the firewall. Now, we need to edit the file /etc/rsyslog.conf. In the configuration file, we uncomment the lines under the labels: _Provides UDP syslog reception_ and _Provides TCP syslog reception_. Once this is finished, we save the file and exit. Make sure to restart rsyslog and establish that its running. 
+* [[rsyslog]]
 
-* When adding a client, we need to have access to the clients system. On the clients system, we add a file called: _/etc/rsyslog.d/name.conf_. In this file on the client system, we add the line: **user.notice @logserversIP** Once this is finished, we are able to communicate between the log server and the log client. 
+### Config file for rsyslog (Dynamic File Creation)
+
+* [[/rsyslog.d/dynamicFils.conf/]]
