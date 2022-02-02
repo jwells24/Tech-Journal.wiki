@@ -4,4 +4,4 @@
 
 ### Config file for rsyslog (Dynamic File Creation)
 
-* [[/rsyslog.d/dynamicFiles.conf/]]
+* [[dynamicFiles.conf]]
