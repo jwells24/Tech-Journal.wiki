@@ -10,4 +10,6 @@
 
 ## Adding a User and changing the password
 
-* In VYOS, the commands to add a user and change their password, as well as change their level of authentication can be done in three commands, illustrated in the screenshot below. 
+* In VYOS, the commands to add a user and change their password, as well as change their level of authentication can be done in three commands, illustrated below:
+
+* Ensure you are in configure mode, then: **set system login user testUser full-name "test user"** | **set system login user testUser authentication plaintext-password testPassword** | **set system login user testUser level admin**. Make sure to commit, and save.
