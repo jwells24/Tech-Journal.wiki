@@ -18,4 +18,4 @@ configuring a DHCP server here [[Configuring DHCP]].
 
 ## Week 4
 
-* In week 4, we dove into creating a network completely from scratch, including layers of switches, DHCP, and DNS. In lab 4-1, we created a small enterprise network completely from scratch and got DHCP and DNS servers up and running in packet tracer. 
+* In week 4, we dove into creating a network completely from scratch, including layers of switches, DHCP, and DNS. In lab 4-1, we created a small enterprise network completely from scratch and got DHCP and DNS servers up and running in packet tracer. More can be found about configuring DNS here [[Configuring DNS]].
