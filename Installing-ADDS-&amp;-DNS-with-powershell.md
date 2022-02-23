@@ -12,4 +12,11 @@ a new forest with the name of our domain, and install DNS.
 
 Once this command completes successfully, you have created your own domain on your Windows Server.
 
+## Add a computer to a domain using powershell
+
+* In order to add a computer, run this command on the computer you want to add to the domain. Ensure that DNS records are
+appropriate. When this command runs, input the username/passwd of a domain admin. Reboot the computer. 
+
+![addComputerDomain](https://user-images.githubusercontent.com/70913875/155420428-e7542d0c-390f-449c-b63f-85419e736d9f.png)
+
 
