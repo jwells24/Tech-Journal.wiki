@@ -25,3 +25,7 @@
 ### Week 4
 
 * This week focused all on setting up RIP routing and creating our first firewalls. We configured rip on both of our routers and removed static routes, and now the network communicates using RIP. More can be found out about rip here [[Configuring RIP]]. The second lab of this week pertains to creating firewalls. We created firewalls and firewall rules on both routers, and improved the security of the network in doing so. We worked on setting rules to allow TCP and icmp connections between machines. More can be found about firewalls and firewall rules here [[Creating Firewalls and Zones/Debugging Firewalls]] and here [[Creating and editing Firewall Rules]]
+
+### Week 5
+
+* In the first Lab of Week 5, we focused on allowing SSH through the firewall to and from multiple machines. More info on allowing SSH through the firewall can be found here [[Working with SSH on VYOS]]. We also added a firewall rule that allowed NTP packets (123/UDP) to our web server for time accurate timestamps. In lab 2 of week 5, we worked specifically on logging with Windows. A myriad of tech entries, including creating a domain/installing dns from powershell, syncing time on Windows, and configuring a sidecar with winlogbeat, can be found in Week 5 here: [[SEC-350]]
