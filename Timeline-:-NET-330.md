@@ -19,3 +19,7 @@ configuring a DHCP server here [[Configuring DHCP]].
 ## Week 4
 
 * In week 4, we dove into creating a network completely from scratch, including layers of switches, DHCP, and DNS. In lab 4-1, we created a small enterprise network completely from scratch and got DHCP and DNS servers up and running in packet tracer. More can be found about configuring DNS here [[Configuring DNS]].
+
+## Week 5
+
+* Week 5 was the first In-person lab we attempted. Our goal in the lab was to set up a multi-layer switch, a 3750 Cisco Switch, as a router. Then, we would configure two more switches, 3750 Cisco Switches, to be edge switches. Attached to these switches would be a workstation that was running Kali live. Our objective was to set up two networks between the two edge switches, and have workstations on each edge station that would be able to ping each other. Configurations were done using CLI, with a connection to the switches via Putty and console cables.  
