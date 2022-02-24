@@ -1,0 +1,3 @@
+# Troubleshooting - Lab 5
+
+* The first issue I ran into was that interface FastEthernet 0/1 was not working. I wasn’t sure why, so I ran show running-config to find out that the interface names were along the lines of GigabitEthernet 4/0/1. Once I changed the interface names, the commands started working. I was also getting a duplicate IP detected message, which I never rectified. The PCs were able to ping each other and everything appeared to be working fine, but I think I may have added an interface for a VLAN twice. 
