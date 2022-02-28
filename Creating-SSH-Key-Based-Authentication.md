@@ -4,7 +4,7 @@
 
 ### Step 1
 
-* On the SSH client, the machine you will be SSHing from, use the comand: **ssh-keygen -t rsa -b 4096** to generate a key with the type RSA. Save the key to the default file and create a useful passphrase. The key will be saved to the location: ** /home/user/.ssh/id_rsa.pub **
+* On the SSH client, the machine you will be SSHing from, use the comand: **ssh-keygen -t rsa -b 4096** to generate a key with the type RSA. Save the key to the default file and create a useful passphrase. The key will be saved to the location: **/home/user/.ssh/id_rsa.pub**
 
 ### Step 2
 
