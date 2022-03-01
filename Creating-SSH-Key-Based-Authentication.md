@@ -13,3 +13,9 @@
 ### Step 3
 
 * Once the key has been sent to the server, move the key on the server to the .ssh directory with the command **cat id_rsa.pub >> .ssh/authorized_keys** Now, you are able to SSH securely from the client to the server. 
+
+# Invalid Known Host 
+
+* If you finish setting up passwordless authentication and you attempt to ssh, and get a lengthy error about a possible man in the middle attack, you will need to fix the known_hosts file to proceed. On the machine you are SSHing from, remove the known_hosts file with the command below in order to allow ssh. 
+
+* **rm .ssh/known_hosts**
