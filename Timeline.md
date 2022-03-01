@@ -29,3 +29,7 @@
 ### Week 5
 
 * In the first Lab of Week 5, we focused on allowing SSH through the firewall to and from multiple machines. More info on allowing SSH through the firewall can be found here [[Working with SSH on VYOS]]. We also added a firewall rule that allowed NTP packets (123/UDP) to our web server for time accurate timestamps. In lab 2 of week 5, we worked specifically on logging with Windows. A myriad of tech entries, including creating a domain/installing dns from powershell, syncing time on Windows, and configuring a sidecar with winlogbeat, can be found in Week 5 here: [[SEC-350]]
+
+### Week 6
+
+* Week 6 is the last week before the assessment, and we are focusing on creating a jump box and enabling port forwarding for our network. In the lab this week, lab 6-1, we focus on creating port forwarding for our WAN interface in place of a static route. More can be found about port forwarding here: [[Configuring Port Forwarding on VYOS]]. Next, we worked on using netplan to establish connectivity of our new jump box system. Working with netplan can be found here: [[Using Netplan]]. Our final task in the lab was to establish passwordless SSH between our DMZ and our jump box. We also needed to enable logging for the jump box, per graylog. More can be found about these tasks here: [[Using rsyslog]] & [[Creating SSH Key Based Authentication]]
