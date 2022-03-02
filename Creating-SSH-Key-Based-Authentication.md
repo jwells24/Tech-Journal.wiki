@@ -8,7 +8,7 @@
 
 ### Step 2
 
-* Make sure you have enabled SSH capabilities on the machine you want to ssh to, the server, and then CD into the .ssh directory on the client. Send the key you just created on the client to the server with the command: **scp id_rsa.pub user@192.168.1.10/home/user/** 
+* Make sure you have enabled SSH capabilities on the machine you want to ssh to, the server, and then CD into the .ssh directory on the client. Send the key you just created on the client to the server with the command: **scp id_rsa.pub user@192.168.1.10:/home/user/** 
 
 ### Step 3
 
