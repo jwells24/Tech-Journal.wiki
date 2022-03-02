@@ -12,3 +12,10 @@
 
 * Now that NGinx is installed, we need to edit the firewall rules to allow a port 80 TCP packet to go from our mgmt01 to the web server, and back. Keep in mind the NAT and port forwarding rules you have created, as these could affect source and destination addresses regarding firewall rules and where traffic is directed. Once you are all set with this, Nginx is running a default page on port 80 as soon as it is installed, so just navigate to http://web-server to access the test page. 
  
+## Creating a Custom Test Page
+
+* We have our Nginx web server running, but we need to add a custom test page to navigate to. First, cd into /var/www/html on the Web server. Remove the default .html file using sudo rm. Create a new file called index.html in the /var/www/html/ directory and use sudo to edit it. The screenshow below shows a basic, custom web page using Nginx. Add this to index.html and make sure to restart nginx, and you will have a custom web page. 
+
+![createWebPageNginx](https://user-images.githubusercontent.com/70913875/156458697-a18a94d2-4ab4-4bc5-9802-bc10354a82fa.png)
+
+ 
