@@ -10,5 +10,5 @@
 
 ![aptInstallNGinx](https://user-images.githubusercontent.com/70913875/156447289-e1b97af1-c8ed-4442-a5cb-954e6168ecd9.png)
 
-* Now that NGinx is installed, we need to edit the firewall rules to allow a port 80 TCP packet to go from our mgmt01 to the web server, and back. 
+* Now that NGinx is installed, we need to edit the firewall rules to allow a port 80 TCP packet to go from our mgmt01 to the web server, and back. Keep in mind the NAT and port forwarding rules you have created, as these could affect source and destination addresses regarding firewall rules and where traffic is directed. Once you are all set with this, Nginx is running a default page on port 80 as soon as it is installed, so just navigate to http://web-server to access the test page. 
  
