@@ -2,16 +2,21 @@
 
 ## System Administration Courses
 
+**System Fundamentals**
 * [[SYS-140]]
 
+**System Administration 1**
 * [[SYS-255]]
 
+**System Administration 2**
 * [[SYS-265]]
 
 ## Computer Security Courses
 
+**Network & Security Controls**
 * [[SEC-350]]
 
 ## Network Courses
 
+**Network Design**
 * [[NET-330]]
