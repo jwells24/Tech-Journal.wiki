@@ -16,6 +16,9 @@
 **Network & Security Controls**
 * [[SEC-350]]
 
+**Ethical Hacking & Pen. Testing**
+* [[SEC-335]]
+
 ## Network Courses
 
 **Network Design**
