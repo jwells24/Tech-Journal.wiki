@@ -1,0 +1,3 @@
+# Port Scanning 1
+
+* In this lab, we worked on enhancing a script to scan ports/machines and deliver an output of up machines and ports using /dev/tcp. We also examined how nmap scans work relating to sudo and non sudo commands. This can result in differences in packets sent, such as the absence of an ICMP packet in a non-sudo scan. Here is a link to the source code I enhanced for this lab: [Bash /dev/tcp Script](https://github.com/jwells24/Tech-Journal/blob/master/bashHostDisc.txt)
