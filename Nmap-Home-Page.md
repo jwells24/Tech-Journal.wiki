@@ -1,8 +1,8 @@
-### Nmap
+# Nmap
 
 * Nmap is one of the best tools for port scanning and reconnaissance that is out there. On this page, I'll detail some nmap commands and specifications to better highlight the uses and importance of this tool.
 
-# Basic Use and Commands
+### Basic Use and Commands
 
 * Nmap can be used from the command line when installed, and for my examples I'm using nmap on Kali Linux. Below is a basic example of how to use Nmap to scan a host to see if it is up. You can see the output below when scanning for a host, we see if the host is up as well as some open ports. 
 
@@ -12,7 +12,7 @@
 
 1. sudo nmap 10.0.17.145 -p 9999 **or** -p 1-9999
 
-# Different types of scans
+### Different types of scans
 
 * An important part of nmap is the number of different scans we have access to. Below is a list of the commands for different scans and what they do.
 
