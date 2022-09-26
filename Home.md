@@ -19,7 +19,7 @@
 **Ethical Hacking & Pen. Testing**
 * [[SEC-335]]
 
-**Information Assurance
+**Information Assurance**
 * [[SEC-345]]
 
 ## Network Courses
