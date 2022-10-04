@@ -12,7 +12,7 @@
 
 1. sudo nmap 10.0.17.145 -p 9999 **or** -p 1-9999
 
-### Different types of scans
+### Different types of scans & commands
 
 * An important part of nmap is the number of different scans we have access to. Below is a list of the commands for different scans and what they do.
 
@@ -21,6 +21,10 @@
 2. -V - This will provide a very verbose scan, with version detection, script detection, and a lot of information on open hosts & ports. 
 
 3. -sN - This scan is a simpler scan, and is less verbose than most options. Use this to see which ports are open on a host and if it is online. 
+
+4. -F - This will scan the top 100 ports in the scan you are conducting.
+
+5. -A - Turns on version detection in the scan against all active ports. 
 
 
 
