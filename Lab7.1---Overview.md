@@ -20,7 +20,7 @@
 
 * Now that we have access to the system, the goal is to find more passwords to try and gain access to the root user and allow us full access of the system. In order to do that, we examine the hidden services and in this case that is mysql. We are able to log into the mysql database using the login information we found from LocalSettings.php. Once inside the mysql database, we can look for unique information and databases such as the mediawiki database. Inside of the mediawiki database, we can search through tables to find information that might be of use to us such as usernames and passwords. By selecting the user table in the mediawiki database, we find three usernames with three different hashes for their passwords. Now, our job is to crack the hash of these passwords and try to use them to gain root access.
 
-* We used hashcat in this lab to crack the password hash, which we knew was a password from rock you. Here is a link to the hashcat page I created for using hashcat: . Once we cracked the password, we were able to ssh into the machine as the root user and successfully gain root access to Pippin.
+* We used hashcat in this lab to crack the password hash, which we knew was a password from rock you. Here is a link to the hashcat page I created for using hashcat: https://github.com/jwells24/Tech-Journal/wiki/Hashcat. Once we cracked the password, we were able to ssh into the machine as the root user and successfully gain root access to Pippin.
 
 ### Reflection
 
