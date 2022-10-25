@@ -13,3 +13,11 @@
 ### Initial Exploitation
 
 * Using the ftp server as our initial vector of exploitation, we are able to read and upload different files to the ftp server. This allowed me to create a script containing a backdoor and upload it to the /upload directory of the web server. Once the script was there, we were able to access the script from the web page and gain access to the /etc/passwd file. This file contained useful information such as usernames and other hidden services.   
+
+* Once we have a valid username and some services from the /etc/passwd file, we are able to go back to the ftp server and look for a password. In this specific lab, we were able to download the LocalSettings.php for the mySql database and find a password and user. This password, combined with a username from /etc/passwd, allowed us to gain intitial access into Pippin. However, we don't have root access quite yet. 
+
+### Gaining root access
+
+* Now that we have access to the system, the goal is to find more passwords to try and gain access to the root user and allow us full access of the system. In order to do that, we examine the hidden services and in this case that is mysql. We are able to log into the mysql database using the login information we found from LocalSettings.php. Once inside the mysql database, we can look for unique information and databases such as the mediawiki database. Inside of the mediawiki database, we can search through tables to find information that might be of use to us such as usernames and passwords. By selecting the user table in the mediawiki database, we find three usernames with three different hashes for their passwords. Now, our job is to crack the hash of these passwords and try to use them to gain root access.
+
+* We used hashcat in this lab to crack the password hash, which we knew was a password from rock you. Here is a link to the hashcat page I created for using hashcat: . Once we cracked the password, we were able to ssh into the machine as the root user and successfully gain root access to Pippin. 
