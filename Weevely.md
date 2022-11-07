@@ -10,3 +10,7 @@
 ![image](https://user-images.githubusercontent.com/70913875/200203528-586468d7-cb47-4d1a-9eed-c0a838d15055.png)
 
 * In the command above, the password is '12345' to access the webshell, which we set in the generate stage. The target location is the file location of your script on the target server.
+
+## Reflections
+
+* After using Weevely in Lab 8.1, it becomes apparent it is a much more user friendly setup compared to using your webshell in a browser. Weevely eliminates the need for you to think about adding + signs in your command and also encrypts the shell. Weevely also takes about the same amount of time, maybe even less, than setting up a traditional webshell which gives it yet another advantage. 
