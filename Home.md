@@ -22,6 +22,9 @@
 **Information Assurance**
 * [[SEC-345]]
 
+**Systems Security**
+* [[SEC-440]]
+
 ## Network Courses
 
 **Network Design**
