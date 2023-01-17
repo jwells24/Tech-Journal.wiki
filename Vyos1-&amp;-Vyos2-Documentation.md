@@ -30,8 +30,12 @@
 
 5. Set eth1 to the LAN interface IP
 
-
+![image](https://user-images.githubusercontent.com/70913875/212962029-29a7b83b-fc8c-4515-9423-70a9a6071e89.png)
 
 6. Set eth2 to the OPT interface IP
+
+![image](https://user-images.githubusercontent.com/70913875/212962433-40d788ff-8b1f-4dac-9cd1-1090d27911bd.png)
+
+7. 
 
 
