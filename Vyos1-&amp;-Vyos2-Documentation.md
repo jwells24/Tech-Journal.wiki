@@ -36,6 +36,13 @@
 
 ![image](https://user-images.githubusercontent.com/70913875/212962433-40d788ff-8b1f-4dac-9cd1-1090d27911bd.png)
 
-7. 
+7. Set NAT source rules for the LAN & OPT networks to get to the WAN network
+
+![image](https://user-images.githubusercontent.com/70913875/212965523-42e1d72c-8a1c-4425-a465-7cba5ac483bd.png)
+
+![image](https://user-images.githubusercontent.com/70913875/212965914-ed83c146-ab3a-47a9-ac24-e4a7ad8fce02.png)
+
+
+
 
 
