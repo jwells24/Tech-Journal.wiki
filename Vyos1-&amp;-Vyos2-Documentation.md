@@ -26,4 +26,12 @@
 
 ![image](https://user-images.githubusercontent.com/70913875/212960372-9027f5f9-e0be-4aa4-82a1-6d7912e6bc1f.png)
 
+![image](https://user-images.githubusercontent.com/70913875/212961652-1f4ea5d0-0a67-4163-bd2d-75f4b4099fb3.png)
+
+5. Set eth1 to the LAN interface IP
+
+
+
+6. Set eth2 to the OPT interface IP
+
 
