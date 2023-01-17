@@ -8,4 +8,22 @@
 
 ![image](https://user-images.githubusercontent.com/70913875/212953407-9291553a-83d9-484e-ac3f-c6c7b85aabe0.png)
 
-2. 
+2. Change default password for Vyos user, then add user and set a password for them. 
+
+![image](https://user-images.githubusercontent.com/70913875/212959197-fa44fe78-7e27-4f83-9094-ab6f023ec8f6.png)
+
+![image](https://user-images.githubusercontent.com/70913875/212959846-86c29017-85a9-4316-96ff-cd1aec9033f3.png)
+
+![image](https://user-images.githubusercontent.com/70913875/212959960-4810ab19-e39c-4c01-a067-3dc610c2f790.png)
+
+3. Set static route to gateway and add a name server
+
+![image](https://user-images.githubusercontent.com/70913875/212960105-8d703d08-bc5f-4e0e-8065-80faa72ba735.png)
+
+![image](https://user-images.githubusercontent.com/70913875/212960605-b12551c0-675e-43b3-b508-64e3127b6c2e.png)
+
+4. Set eth0 to the WAN interface IP
+
+![image](https://user-images.githubusercontent.com/70913875/212960372-9027f5f9-e0be-4aa4-82a1-6d7912e6bc1f.png)
+
+
