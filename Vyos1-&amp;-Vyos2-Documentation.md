@@ -42,6 +42,12 @@
 
 ![image](https://user-images.githubusercontent.com/70913875/212965914-ed83c146-ab3a-47a9-ac24-e4a7ad8fce02.png)
 
+8. Set DNS forwarding allow-from and listen-address rules
+
+![image](https://user-images.githubusercontent.com/70913875/212966951-3c0d1624-161a-4a4e-b6e9-7285fdbb7aa2.png)
+
+9. 
+
 
 
 
