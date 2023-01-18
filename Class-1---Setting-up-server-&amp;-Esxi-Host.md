@@ -1,4 +1,4 @@
-# Class 1
+# Server & ESXi Installation
 
 * Server Number 7
 
