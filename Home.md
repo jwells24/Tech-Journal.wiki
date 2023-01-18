@@ -25,6 +25,9 @@
 **Systems Security**
 * [[SEC-440]]
 
+**Advanced DevOps**
+* [[SEC-480]]
+
 ## Network Courses
 
 **Network Design**
