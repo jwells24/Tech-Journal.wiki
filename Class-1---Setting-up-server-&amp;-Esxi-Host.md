@@ -32,6 +32,18 @@
 
 ![image](https://user-images.githubusercontent.com/70913875/213221504-e036a682-7ddd-4715-8eee-4697f6bc6ec1.png)
 
+9. Now, you will reboot the server and reach a page where the DHCP lookup is failed. Next, you have to set the Static IP, gateway, subnet mask, and DNS servers for the server. Once you have set the static IPs, plug in the cable into the first NIC slot on your server and change the NIC adapter to the one that says connected. 
+
+10. Once you switch the network adapter to the correct one, you should be able to access ESXi from chrome and your server should be at this page. 
+
+![image](https://user-images.githubusercontent.com/70913875/213230262-5ce31a77-b6e4-43dc-a2c2-bb22d3ab7af0.png)
+
+11. Access your ESXi host from the browser, and disconnect the ethernet cable in the IPMI port and leave the ethernet cable in the NIC 1 slot. 
+
+![image](https://user-images.githubusercontent.com/70913875/213236464-b3eb11cf-db8e-45a4-b41d-659b07e05e7e.png)
+
+12. Now that ESXi is installed, the installation is complete.
+
 
 
 
