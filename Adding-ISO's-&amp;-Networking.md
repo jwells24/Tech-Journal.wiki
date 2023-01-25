@@ -20,4 +20,15 @@
 
 ![image](https://user-images.githubusercontent.com/70913875/214587939-dbfc160b-faaa-41b3-8a7f-26e360b800cb.png)
 
-### 
+### Adding ISO's to the datastore
+
+1. First, SSH into your box and navigate to the datastore and the ISO's directory we created above.
+
+![image](https://user-images.githubusercontent.com/70913875/214588917-e32b5270-cddd-4068-a5f3-2da7b6a3c6be.png)
+
+2. Copy the link address to the ISO that you want, and paste it into the terminal combining it with a wget like below.
+
+![image](https://user-images.githubusercontent.com/70913875/214589607-ef3a771d-b0a8-4246-b99d-96e7e93c2379.png)
+
+###
+
