@@ -25,3 +25,25 @@
 3. Next, we want to set our ssh listen-address to ssh is working with the command below.
 
 * **set service ssh listen-address 0.0.0.0**
+
+4. Power down the system and turn it back on to check if dhcp is working. The next step is to change our vyos password to a stronger password using the command below.
+
+* **set system login user vyos authentication plaintext-password secretpassword**
+
+5. Next, delete the ethernet eth0 dhcp address because it is unnecessary, using the command below.
+
+* **delete interfaces ethernet eth0 address dhcp**
+
+6. Set the static IP of the eth0 interfaces on 480-fw using the command below.
+
+* **set interfaces ethernet eth0 address 192.168.1.1/24**
+
+7. Next, we set the default gateway of our vyos box with the command below.
+
+* **set protocols static route 0.0.0.0/0 next-hop 192.168.7.250**
+
+8. Now, set the default address for our eth1 interface to a WAN address using the command below. 
+
+* **set interfaces ethernet eth1 address 10.0.17.2/24**
+
+9. 
