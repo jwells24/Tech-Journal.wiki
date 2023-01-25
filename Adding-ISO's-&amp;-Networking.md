@@ -1,5 +1,7 @@
 # Adding ISO's & Networking
 
+* ISO's web address: http://192.168.3.120:8000 on cyber.local
+
 ### Creating a new Datastore
 
 1. First, click New Datastore in the ESXi web interface
@@ -30,5 +32,22 @@
 
 ![image](https://user-images.githubusercontent.com/70913875/214589607-ef3a771d-b0a8-4246-b99d-96e7e93c2379.png)
 
-###
+### Adding a new Virtual Switch Port in ESXi
+
+1. Navigate to the networking tab and select add virtual standard switch
+
+![image](https://user-images.githubusercontent.com/70913875/214590471-de5a7e4c-8830-48d8-be3a-82eef7eb2c69.png)
+
+2. Fill out a name and determine what uplinks are necessary, in this case none and click finish.
+
+![image](https://user-images.githubusercontent.com/70913875/214590681-d9594852-246f-4f06-b31f-fec4f0fec413.png)
+
+### Adding a Port Group
+
+1. Navigate to the networking tab, and click **Add a port group** and fill out the correct information, selecting the correct switch to use. When done, hit finish.  
+
+![image](https://user-images.githubusercontent.com/70913875/214591204-35eb1249-6c14-45ba-b55a-81a4805566b8.png)
+
+
+
 
