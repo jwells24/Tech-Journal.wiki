@@ -1,5 +1,7 @@
 # Creating our VYOS firewall
 
+* We are using VYOS as a firewall, so remember to enter configure mode, then commit and save. 
+
 ### Creating the box
 
 1. Navigate to the Virtual machines tab, and select create a new virtual machine. Fill out the prompts and select your ISO, storage, and other prompts. Make sure to trim ram and memory if necessary, as well as selecting thin provisioning for the hard drive. Hit finish when complete.
@@ -46,4 +48,28 @@
 
 * **set interfaces ethernet eth1 address 10.0.17.2/24**
 
-9. 
+9. Next, set the default name servers for our network with the commands below. 
+
+* **set system name-server 192.168.4.4**
+* **set system name-server 192.168.4.5**
+
+10. Next, let's set some rules for dns forwarding so our box nows how to handle name resolution with the commands below.
+
+* **set service dns forwarding listen-address 10.0.17.2**
+
+* **set service dns forwarding allow-from 10.0.17.0/24**
+
+* **set service dns forwarding system**
+
+11. Now let's set a nat rule for addresses coming from the WAN with the commands below.
+
+* **set nat source rule 10 source address 10.0.17.0/24**
+
+* **set nat source rule 10 outbound-interface eth0**
+
+* **set nat source rule 10 translation address masquerade**
+
+12. Lastly, set the system host name using the command below.
+
+* **set system host-name 480-fw**
+
