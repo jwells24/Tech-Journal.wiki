@@ -21,9 +21,9 @@
 * **delete interfaces ethernet eth0 hw-id**
 
 2. Next, we want to give our first interface, eth0, a dhcp address using the command below.
-
-* **set interfaces ethernet eth0 address dhcp**
-
+```bash
+set interfaces ethernet eth0 address dhcp
+```
 3. Next, we want to set our ssh listen-address to ssh is working with the command below.
 
 * **set service ssh listen-address 0.0.0.0**
