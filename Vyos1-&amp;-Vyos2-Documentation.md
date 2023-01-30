@@ -2,7 +2,12 @@
 
 * For this first project, we need to configure two VYOS routers on our network that will eventually work redundantly with each other. Below, for each router, are the steps in which I configured each of the routers and every command I used. Also linked below are the compiled VYOS configurations for each router. 
 
-## Vyos01
+## Vyos01 & Vyos02
+
+* For the purpose of this lab, I used the same commands on both of VYOS Routers, except for the small changes like different IP addresses as well as individual system information. The command outputs for both routers can be found below:
+
+* Vyos01 -
+* Vyos02 -  
 
 1. Set Host-Name
 
