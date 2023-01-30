@@ -11,5 +11,8 @@ nmtui
 * Setting up the network through the GUI, using nmtui, we should end up with network settings like this. 
 ![image](https://user-images.githubusercontent.com/70913875/215565645-c0c83149-3978-4b91-b52b-b8ae26f966bb.png)
 
-3. 
-
+3. Disable Root SSH by editing the file below with the command below, and changing **PermitRootLogin yes** to **PermitRootLogin no**
+```bash
+sudo vi /etc/ssh/sshd_config
+```
+4. 
