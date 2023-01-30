@@ -15,4 +15,10 @@ nmtui
 ```bash
 sudo vi /etc/ssh/sshd_config
 ```
-4. 
+## Setupt 2FA for SSH to web01
+
+* I won't rewrite the steps that I followed in this tutorial out, https://www.linuxbabe.com/redhat/ssh-two-factor-authentication-centos-rhel , but I followed every step and ill summarize my process.
+
+* You first have to install google_authenticator, then for the account that you want to use authenticator with, in my case jwells, you create a google_authenticator key for that accounts SSH directory. Now, you should have a key in your users directory. Once you have a key, you make a few edits to the pam.d config file and the sshd config file, and then you are ready to ssh with google auth. 
+
+![image](https://user-images.githubusercontent.com/70913875/215583233-fa0d7d43-f48d-4247-9dcd-f8e416efa909.png)
