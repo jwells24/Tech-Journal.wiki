@@ -74,8 +74,25 @@ set high-availability vrrp group langroup7 address 10.0.5.1/24
 
 1. On Vyos01, use the commands below to setup port forwarding for HTTP. 
 ```bash
-
+set nat destination rule 30 destination port 80
+set nat destination rule 30 description "HTTP to web01"
+set nat destination rule 30 inbound-interface eth0
+set nat destination rule 30 protocol tcp
+set nat destination rule 30 translation address 10.0.5.100
+set nat destination rule 30 translation port 80
 ```
+
+2. On Vyos01, use the commands below to setup port forwarding for SSH.
+```bash
+set nat destination rule 40 destination port 22
+set nat destination rule 40 description "SSH to web01"
+set nat destination rule 40 inbound-interface eth0
+set nat destination rule 40 protocol tcp
+set nat destination rule 40 translation address 10.0.5.100
+set nat destination rule 40 translation port 22
+```
+
+3. Make sure to use these same commands for each NAT rule on Vyos02 as well so Vyos02 can have port forwarding if it is the master router. 
 
 
 
