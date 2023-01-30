@@ -51,7 +51,28 @@
 
 ![image](https://user-images.githubusercontent.com/70913875/212966951-3c0d1624-161a-4a4e-b6e9-7285fdbb7aa2.png)
 
-9. 
+## VRRP & Redundancy
+
+* In this project, we have to configure VRRP & create a virtual address for redundancy between our two routers. Here are the steps I took below.
+
+1. First, use the commands below to setup a vrrp group, interface, and address on vyos01 for both eth0 and eth1. 
+```bash
+set high-availability vrrp group wangroup7 vrid 157
+set high-availability vrrp group wangroup7 interface eth0
+set high-availability vrrp group wangroup7 address 10.0.17.107/24
+
+set high-availability vrrp group langroup7 vrid 157
+set high-availability vrrp group langroup7 interface eth1
+set high-availability vrrp group langroup7 address 10.0.5.1/24
+```
+
+2. Do the same thing on vyos02, using the same commands to create the second redundant router.
+
+## Port Forwarding
+
+* In this project, we have to configure port forwarding for HTTP & SSH. These are the steps I took to achieve this.
+
+1. 
 
 
 
