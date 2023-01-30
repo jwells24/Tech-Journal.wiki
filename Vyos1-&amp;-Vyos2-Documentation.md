@@ -72,7 +72,10 @@ set high-availability vrrp group langroup7 address 10.0.5.1/24
 
 * In this project, we have to configure port forwarding for HTTP & SSH. These are the steps I took to achieve this.
 
-1. 
+1. On Vyos01, use the commands below to setup port forwarding for HTTP. 
+```bash
+
+```
 
 
 
