@@ -1,0 +1,16 @@
+# Vyos01 and Vyos02 Modifications for Project 2
+
+* For project 2, we need to work on configuring the OPT network and also providing changes to the port forwarding and NAT rules. As per project 1, the interfaces for the OPT network was set up already so we just need to add some NAT/DNS rules and VRRP to start.
+
+### Vyos01 and Vyos02 Configs
+
+* For all of these commands below, I've executed them on both vyos routers with the only differences being in IP addresses. 
+
+1. Set up VRRP for the OPT network with the commands below.
+```bash
+set high-availability vrrp group optgroup7 vrid 157
+set high-availability vrrp group optgroup7 interface eth2
+set high-availability vrrp group optgroup7 address 10.0.6.1/24
+```
+
+2. The NAT source rules were already created in the last project, along with DNS forwarding and listening rules, so we don't have to worry about them. 
