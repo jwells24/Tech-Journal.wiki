@@ -40,7 +40,34 @@ sudo netplan apply
 hostname ha1
 ```
 
-### Configuring HAProxy
+### Installing & Configuring HAProxy
 
+* This process was done on both HAProxy servers. Also, this is the tutorial I followed to install HAProxy: https://linuxhostsupport.com/blog/how-to-install-and-configure-haproxy-on-ubuntu-20-04/
 
-### Configuring Keepalived
+1. Install HAproxy with the commands below. Each line is a seperate command, to be done in successive order from the top.
+```bash
+sudo apt show haproxy
+
+sudo apt install software-properties-common
+
+sudo add-apt-repository ppa:vbernat/haproxy-2.5
+
+sudo apt update
+
+sudo apt install haproxy
+```
+
+2. Now that HAProxy is installed, we need to configure it for our webservers. Edit the haproxy.cfg file at **/etc/haproxy/haproxy.cfg** and append these lines below. Make sure to use the correct addresses.
+```bash
+frontend haproxy-main
+    bind *:80
+    option forwardfor  
+    default_backend apache_webservers    
+
+backend apache_webservers
+    balance roundrobin
+    server web01	10.0.5.100:80 check
+    server web02	10.0.5.101:80 check
+```
+
+### Installing & Configuring Keepalived
