@@ -70,4 +70,10 @@ backend apache_webservers
     server web02	10.0.5.101:80 check
 ```
 
+3. Now, you're load balancer should be working correctly. Configure HAproxy the same way for ha2, and both load balancers will be working.
+
 ### Installing & Configuring Keepalived
+
+* Keepalived should be installed the same way on both HAproxy servers.
+
+1. 
