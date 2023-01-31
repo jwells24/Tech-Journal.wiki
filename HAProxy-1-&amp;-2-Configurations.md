@@ -2,7 +2,9 @@
 
 * For project 2, we are going to be setting up two different ubuntu servers that will be running HAProxy and keepalived between each other.
 
-### Configurations
+### Configurations for internet
+
+* Keep in mind, we are using ha1 and ha2 as two proxy servers, so these configurations will be used on both ha1 and ha2 with only minor differences in IP address. 
 
 1. Log into the boxes and elevate to root, as well as change the password for champuser with the commands below.
 ```bash
@@ -32,3 +34,13 @@ sudo netplan generate
 
 sudo netplan apply
 ```
+
+4. Change the hostname with the command below
+```bash
+hostname ha1
+```
+
+### Configuring HAProxy
+
+
+### Configuring Keepalived
