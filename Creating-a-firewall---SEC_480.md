@@ -2,6 +2,8 @@
 
 * We are using VYOS as a firewall, so remember to enter configure mode, then commit and save. 
 
+* Link to Milestone 1 480-fw commands: [Milestone1-480-fw](https://github.com/jwells24/Tech-Journal/blob/master/FirewallConfigs/480-fw-milestone1config.txt)
+
 ### Creating the box
 
 1. Navigate to the Virtual machines tab, and select create a new virtual machine. Fill out the prompts and select your ISO, storage, and other prompts. Make sure to trim ram and memory if necessary, as well as selecting thin provisioning for the hard drive. Hit finish when complete.
