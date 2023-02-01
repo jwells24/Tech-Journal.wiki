@@ -13,4 +13,18 @@
 ![image](https://user-images.githubusercontent.com/70913875/216069803-e5be3aca-f91f-48c0-9711-797e4dfe2fd4.png)
 
 
-3. 
+3. Once you reach the "Set Password" screen, enter audit mode by pressing **CTR + Left Shift + F3**. Now, you should be here.
+
+![image](https://user-images.githubusercontent.com/70913875/216071888-ae9737db-9cbb-4103-97bc-1ca9c51b3d12.png)
+
+4. Now, run powershell as an administrator and type the command below, sconfig, to enter configuration.
+```bash
+sconfig
+```
+
+5. First, in sconfig, change the Windows Update Settings to manual by choosing "Windows Update Settings" and selecting Manual.
+
+6. Next, in sconfig, change the time zone to Eastern time so the time and date are correct.
+
+7. Next, Search for All updates to your box and download/install all of the updates. 
+
