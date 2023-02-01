@@ -30,7 +30,14 @@
 
 ![image](https://user-images.githubusercontent.com/70913875/216080459-4b6d7baa-8a88-497d-9f00-6cb6548444d3.png)
 
-8. 
+8. Once the Stage 1 installation is finished, hit continue and login to your root account. 
+
+9. Starting with the stage 2 installation, in Vcenter Server Config use these NTP time protocols shown below. 
+
+![image](https://user-images.githubusercontent.com/70913875/216084017-85fcc5ad-b369-4f6b-bf52-c755b59ec3e5.png)
+
+10. 
+
 
 
 
