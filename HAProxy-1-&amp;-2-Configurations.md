@@ -46,6 +46,8 @@ hostname ha1
 
 1. Install HAproxy with the commands below. Each line is a seperate command, to be done in successive order from the top.
 ```bash
+sudo apt update && sudo apt upgrade
+
 sudo apt show haproxy
 
 sudo apt install software-properties-common
