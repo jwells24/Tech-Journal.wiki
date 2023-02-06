@@ -2,7 +2,7 @@
 
 * For project 2, we are going to be setting up two different ubuntu servers that will be running HAProxy and keepalived between each other.
 
-### Configurations for internet
+### Configurations for internet **(Netplan)**
 
 * Keep in mind, we are using ha1 and ha2 as two proxy servers, so these configurations will be used on both ha1 and ha2 with only minor differences in IP address. 
 
