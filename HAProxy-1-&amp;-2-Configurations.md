@@ -76,6 +76,37 @@ backend apache_webservers
 
 ### Installing & Configuring Keepalived
 
-* Keepalived should be installed the same way on both HAproxy servers.
+* Keepalived should be installed the same way on both HAproxy servers. Tutorial I followed: https://tecadmin.net/setup-ip-failover-on-ubuntu-with-keepalived/
 
-1. 
+1. Install keepalived with the command below.
+```bash
+sudo apt install keepalived
+```
+
+2. Edit the configuration file at **/etc/keepalived/keepalived.conf** and create the file below with the correct information. Make sure the interface and virtual IP address are set correctly. 
+```bash
+! Configuration File for keepalived
+
+global_defs {
+   notification_email {
+     jack.wells@mymail.champlain.edu
+   }
+   smtp_server localhost
+   smtp_connect_timeout 30
+}
+
+vrrp_instance VI_1 {
+    state MASTER
+    interface ens160
+    virtual_router_id 101
+    priority 101
+    advert_int 1
+    authentication {
+        auth_type PASS
+        auth_pass 1111
+    }
+    virtual_ipaddress {
+        10.0.6.19
+    }
+}
+```
