@@ -13,4 +13,15 @@ set high-availability vrrp group optgroup7 interface eth2
 set high-availability vrrp group optgroup7 address 10.0.6.1/24
 ```
 
-2. The NAT source rules were already created in the last project, along with DNS forwarding and listening rules, so we don't have to worry about them. 
+2. The NAT source rules were already created in the last project, along with DNS forwarding and listening rules, so we don't have to worry about them.
+
+3. However, we do need to add a new port forwarding rule to forward HTTP to the virtual IP address on keepalived of our HAProxy servers. This can be done by using the commands below to edit our old HTTP port forwarding rule and add the new IP address.
+```bash
+delete nat destination rule 30 description
+
+delete nat destination rule 30 translation address
+
+set nat destination rule 30 description "HTTP To HAProxy VIP"
+
+set nat destination rule 30 translation address 10.0.6.19
+``` 
