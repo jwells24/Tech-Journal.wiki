@@ -110,3 +110,10 @@ vrrp_instance VI_1 {
     }
 }
 ```
+
+3. With this configuration file in place, restart keepalived and check the status with the commands below and it should be working.
+```bash
+sudo systemctl restart keepalived
+
+sudo systemctl status keepalived
+```
