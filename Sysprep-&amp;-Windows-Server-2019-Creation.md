@@ -26,5 +26,45 @@ sconfig
 
 6. Next, in sconfig, change the time zone to Eastern time so the time and date are correct.
 
-7. Next, Search for All updates to your box and download/install all of the updates. 
+7. Next, Search for All updates to your box and download/install all of the updates. Remember if the updates are stalling, hit enter a couple times in the terminal. 
+
+8. Once there are no updates left, our next step is to install vmware tools for box. This can be done in ESXi using the screenshot below. Then, in the next screenshot, navigate to the DVD drive on your box and invoke setup64.exe. 
+
+![image](https://user-images.githubusercontent.com/70913875/217115102-93e0583f-3ed4-4867-9de1-2f0ffd2f0048.png)
+
+![image](https://user-images.githubusercontent.com/70913875/217115331-58b6a852-b545-4338-ad0d-cc2809392d95.png)
+
+9. Our next task, in powershell running as an admin, is to pulldown the sysprep script into a notepad. This can be done using the command below.
+```bash
+wget https://linktoscript.com -OutFile windows-sysprep.ps1
+```
+
+10. The final sysprep script should look like the one below, make sure to uncomment and comment the correct lines. 
+```bash
+Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
+Start-Service sshd
+# a good time to complete via remote ssh
+Set-Service -Name sshd -StartupType 'Automatic'
+Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true
+New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
+Write-Host "Create a deployer user: Enter Password"
+$pw = Read-Host -AsSecureString
+New-LocalUser -Name deployer -Password $pw -AccountNeverExpires -PasswordNeverExpires:$true
+Add-LocalGroupMember -Group Administrators -Member deployer
+Write-Host "Pull down unattend.xml and then sysprep the box"
+wget https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/windows/unattend.xml -Outfile C:\Unattend.xml
+C:\Windows\System32\Sysprep\sysprep.exe /oobe /generalize /unattend:C:\unattend.xml
+Write-Host "Set Power to High Performance"
+#powercfg -setactive 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c
+```
+
+11. Now, get the file ready for execution with the first two commands below, then run the script with the final command.
+```bash
+Unblock-file .\windows-prep.ps1
+
+Set-ExecutionPolicy RemoteSigned
+
+.\windows-prep.ps1
+```
+
 
