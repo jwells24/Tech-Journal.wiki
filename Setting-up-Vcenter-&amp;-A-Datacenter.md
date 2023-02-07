@@ -32,11 +32,17 @@
 
 8. Once the Stage 1 installation is finished, hit continue and login to your root account. 
 
-9. Starting with the stage 2 installation, in Vcenter Server Config use these NTP time protocols shown below. 
+9. Starting with the stage 2 installation, in Vcenter Server Config, some of the data should automatically appear. Make sure to make the config page look like the image below by changing the time synchronization name and the hostname if they are not correct.
 
-![image](https://user-images.githubusercontent.com/70913875/216084017-85fcc5ad-b369-4f6b-bf52-c755b59ec3e5.png)
+![image](https://user-images.githubusercontent.com/70913875/217390750-c4c85b14-9430-4d7e-80d6-6b154e6a507b.png)
 
-10. 
+10. In the SSO configuration on the next page, change the single sign-on domain name to vsphere.local and input a password for the admin.
+
+![image](https://user-images.githubusercontent.com/70913875/217391217-c30062aa-af6a-423d-9f83-d49a7dc83e41.png)
+
+11. Uncheck the box for CEIP, and finish with the Stage 2 installation.
+
+12. Once the stage two installation has finished, our next step is to
 
 
 
