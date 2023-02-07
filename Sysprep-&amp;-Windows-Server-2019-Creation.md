@@ -105,3 +105,27 @@ Add-DNSServerResourceRecordPTR -ZoneName 17.0.10.in-addr.arpa -Name 100 -PTRDoma
 Add-DNSServerResourceRecordPTR -ZoneName 17.0.10.in-addr.arpa -Name 4 -PTRDomainName dc1.cyber.local
 ```
 
+5. Our next goal is to enable remote desktop via powershell, which can be done with the commands below.
+```bash
+Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -name "fDenyTSConnections" -value 0
+
+Enable-NetFirewallRule -DisplayGroup "Remote Desktop"
+```
+
+6. Next, we want to install DHCP services from powershell and configure it properly, which can be done with the commands below.
+```bash
+Install-WindowsFeature DHCP -IncludeManagementTools
+
+netsh dhcp add securitygroups
+
+Add-DHCPServerv4Scope -Name “Workstation Scope” -StartRange 10.0.17.101 -EndRange 10.0.17.150 -SubnetMask 255.255.255.0 -State Active
+
+Set-DhcpServerv4Scope -ScopeId 10.0.17.0 -LeaseDuration 2.00:00:00
+
+Set-DHCPServerv4OptionValue -ScopeID 10.0.17.0 -DnsDomain jack.local -DnsServer 10.0.17.4 -Router 10.0.17.2
+
+Add-DhcpServerInDC -DnsName jack.local -IpAddress 10.0.17.4
+
+Restart-service dhcpserver
+```
+
