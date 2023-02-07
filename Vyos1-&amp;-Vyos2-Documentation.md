@@ -6,8 +6,8 @@
 
 * For the purpose of this lab, I used the same commands on both of VYOS Routers, except for the small changes like different IP addresses as well as individual system information. The command outputs for both routers can be found below:
 
-* Vyos01 - [Week2ConfigCommands](https://github.com/jwells24/Tech-Journal/blob/master/FirewallConfigs/vyos01-SEC440-project1.txt)
-* Vyos02 - [Week2ConfigCommands](https://github.com/jwells24/Tech-Journal/blob/master/FirewallConfigs/vyos02-sec440-week2.txt) 
+* Vyos01 - [Week2ConfigCommands](https://github.com/jwells24/Tech-Journal/blob/master/SEC-440/FirewallOutputs/vyos01-SEC440-project1.txt)
+* Vyos02 - [Week2ConfigCommands](https://github.com/jwells24/Tech-Journal/blob/master/SEC-440/FirewallOutputs/vyos02-sec440-week2.txt) 
 
 1. Set Host-Name
 
