@@ -79,12 +79,29 @@ Set-ExecutionPolicy RemoteSigned
 
 2. Change the hostname using the Windows Server GUI to dc1.
 
-3. Now, SSH into the windows server after restarting from another box, xubuntu-wan, and let's install ADDS with the commands below.
+3. Now, SSH into the windows server after restarting from another box, xubuntu-wan, and let's install ADDS and DNS with the commands below.
 ```bash
 Install-WindowsFeature -name AD-Domain-Services -IncludeManagementTools
 
 Install-ADDSForest -DomainName jack.local -DomainNetBIOSName AD -InstallDNS
 ``` 
 
-4. The computer should reboot, and you can log back in as the administrator. 
+4. The computer should reboot, and you can log back in as the administrator. Now, we want to add some A & PTR Records in powershell. Below, I added A & PTR Records for three machines in our environment, and one PTR record for our domain controller using powershell. I also added a reverse lookup zone in the first line of code.
+```bash
+Add-DnsServerPrimaryZone -NetworkId "10.0.17.0/24" -ReplicationScope Domain
+
+Add-DnsServerResourceRecordA -Name vcenter01 -IPv4Address 10.0.17.3 -ZoneName jack.local 
+
+Add-DNSServerResourceRecordPTR -ZoneName 17.0.10.in-addr.arpa -Name 3 -PTRDomainName vcenter01.cyber.local
+
+Add-DnsServerResourceRecordA -Name 480-fw -IPv4Address 10.0.17.2 -ZoneName jack.local 
+
+Add-DNSServerResourceRecordPTR -ZoneName 17.0.10.in-addr.arpa -Name 2 -PTRDomainName 480-fw.cyber.local
+
+Add-DnsServerResourceRecordA -Name xubuntu-wan -IPv4Address 10.0.17.100 -ZoneName jack.local 
+
+Add-DNSServerResourceRecordPTR -ZoneName 17.0.10.in-addr.arpa -Name 100 -PTRDomainName xubuntu-wan.cyber.local
+
+Add-DNSServerResourceRecordPTR -ZoneName 17.0.10.in-addr.arpa -Name 4 -PTRDomainName dc1.cyber.local
+```
 
