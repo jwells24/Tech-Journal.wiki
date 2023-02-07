@@ -2,7 +2,7 @@
 
 * For this wiki, we will be creating a new Windows Server 2019 box and prepping it for use with AD & DHCP. First off, refer to the [this entry](https://github.com/jwells24/Tech-Journal/wiki/Adding-ISO%27s-%26amp%3B-Networking) to pull down the Windows Server 2019 VM to the ISOs datastore so we can create the new VM.
 
-### Creating the VM
+### Creating and Sysprepping the VM
 
 1. First, we need to navigate to "Create a new Virtual Machine" in ESXi and create a new virtual Machine. Make sure to use thin-provisioning, and use the Windows Server 2019 ISO. We will also be using ESXI 8.0, with default RAM and storage options. 
 
@@ -67,4 +67,24 @@ Set-ExecutionPolicy RemoteSigned
 .\windows-prep.ps1
 ```
 
+12. Restart the box, and then run the third to last line of the script in powershell to clean up sysprep. 
+
+13. Lastly, remove the ISO file by going to VM settings in ESXi and changing the CD/DVD drive from **Datastore ISO file** to **Host device**. Now, the box is ready for us to configure it as a domain controller.
+
+## Configuring DC1 as a Domain Controller
+
+1. Now, with our box fully sysprepped, it is to time to set up the domain controller. First, we want to set our IP and get our box connected to the internet. Do this by editing the adapter settings like below. 
+
+![image](https://user-images.githubusercontent.com/70913875/217118754-cdc20506-3539-45f5-91cb-573ac5844cda.png)
+
+2. Change the hostname using the Windows Server GUI to dc1.
+
+3. Now, SSH into the windows server after restarting from another box, xubuntu-wan, and let's install ADDS with the commands below.
+```bash
+Install-WindowsFeature -name AD-Domain-Services -IncludeManagementTools
+
+Install-ADDSForest -DomainName jack.local -DomainNetBIOSName AD -InstallDNS
+``` 
+
+4. The computer should reboot, and you can log back in as the administrator. 
 
