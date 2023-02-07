@@ -2,9 +2,9 @@
 
 * For project 2, we need to work on configuring the OPT network and also providing changes to the port forwarding and NAT rules. As per project 1, the interfaces for the OPT network was set up already so we just need to add some NAT/DNS rules and VRRP to start.
 
-* Vyos01 Commands Output for Project 2 - [Vyos01Project2ConfigCommands](https://github.com/jwells24/Tech-Journal/blob/master/FirewallConfigs/vyos01-SEC440-project2.txt)
+* Vyos01 Commands Output for Project 2 - [Vyos01Project2ConfigCommands](https://github.com/jwells24/Tech-Journal/blob/master/SEC-440/FirewallOutputs/vyos01-SEC440-project2.txt)
 
-* Vyos02 Commands Output for Project 2 - [Vyos02Project2ConfigCommands](https://github.com/jwells24/Tech-Journal/blob/master/FirewallConfigs/vyos02-SEC440-project2.txt)
+* Vyos02 Commands Output for Project 2 - [Vyos02Project2ConfigCommands](https://github.com/jwells24/Tech-Journal/blob/master/SEC-440/FirewallOutputs/vyos02-SEC440-project2.txt)
 
 ### Vyos01 and Vyos02 Configs
 
