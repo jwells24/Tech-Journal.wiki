@@ -42,7 +42,26 @@
 
 11. Uncheck the box for CEIP, and finish with the Stage 2 installation.
 
-12. Once the stage two installation has finished, our next step is to
+12. Once the stage two installation has finished, our next step is to navigate to **http://vcenter.jack.local** and log in as **administrator@vsphere.local**. Our Vcenter box has been successfully created and deployed.
+
+### Creating a datacenter and adding Hosts
+
+1. In the vcenter UI, right click on **vcenter.jack.local** and click on **New Datacenter** and name it appropriately.
+
+![image](https://user-images.githubusercontent.com/70913875/217394749-7c75a57a-c5e6-421b-aa6a-d6656548fe11.png)
+
+2. Next, let's add a host by right clicking on our new datacenter and clicking **Add Host**
+
+![image](https://user-images.githubusercontent.com/70913875/217394853-5d57ae4b-d391-4fb3-bea1-bfe9109e02b3.png)
+
+3. Let's add our ESXi host. Use the IP address **192.168.7.17** and input the username **root** and the correct password. With a successful connection, we should see this information pop up in the next step. 
+
+![image](https://user-images.githubusercontent.com/70913875/217395197-0bd7d68d-84ac-4e9a-b24d-5c92bbff6d75.png)
+
+4. Assign the evaluation license to our vm and move through the defaults for the rest of the configuration. Now, our host should appear in the folder **480-Devops**. 
+
+
+
 
 
 
