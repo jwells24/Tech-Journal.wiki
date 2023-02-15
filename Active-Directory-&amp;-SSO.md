@@ -42,4 +42,19 @@ Install-AdcsCertificationAuthority -CAType EnterpriseRootCA
 openssl s_client -connect dc1:636 -showcerts
 ```
 
-2. 
+2. Copy and paste the certificate into a file on xubuntu-wan.
+
+### Configure a secondary SSO provider
+
+1. In Vcenter, on the side panel, navigate to 'Single Sign On', 'Configuration', and then 'Identity Sources'. Click on 'Add'.
+
+![image](https://user-images.githubusercontent.com/70913875/219055389-74ac55a9-bc14-4af5-b83f-394d67941e4d.png)
+
+2. Fill out the information, and make sure to add your certificate.
+
+![image](https://user-images.githubusercontent.com/70913875/219057480-cbd0dae9-6107-463c-bca2-a10a1918ee06.png)
+
+3. Next, navigate to 'Users & Groups' in 'Single Sign On'. Go to 'Users & Groups' and select add. Add the domain user you want to be able to log into vcenter, and now Single Sign On is working.
+
+![image](https://user-images.githubusercontent.com/70913875/219059980-06a7cb65-6bb9-4df8-b63b-436a2291c9e6.png)
+
