@@ -39,4 +39,39 @@ $vcenter="vcenter.jack.local"
 Connect-VIServer -Server $vcenter
 ```
 
-2. 
+2. Use the command below to see the active virtual machines in Vcenter, once you have successfully connected. Use the second command below to view the datastores available to you.
+```
+Get-VM
+
+Get-DataStore
+```
+
+3. Set a variable for your DC1 virtual machine and set a variable for that grabs the snapshot 'base' of DC1 using the commands below. Also, set a variable for the vmhost using the last command below. 
+```
+$vm = Get-VM -Name DC1-super7
+
+$snapshot = Get-Snapshot -VM $vm -Name "Base"
+
+$vmhost=Get-VMHost -Name "192.168.7.17"
+```
+
+4. Set a variable for a datastore using the command below. Also, create a variable for the linked clone we want to create using the second command below.
+```
+$ds = Get-DataStore -Name "datastore1-super7"
+
+$linkedClone = "{0}.linked" -f $vm.name
+```
+
+5. Now, create a new linked virtual machine and then a new, fully operational base vm with the second command.  
+```
+$linkedvm = New-VM -LinkedClone -Name $linkedClone -VM $vm -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $ds
+
+$newvm = New-VM -LinkedClone -Name "server.2019.gui.base" -VM $linkedvm -VMHost $vmhost -Datastore $ds
+```
+
+6. Take a snapshot of the vm we just created using the command below. Also, removed the DC1-linked vm using the second command below.
+```
+$newvm | New-Snapshot -Name "Base"
+
+$linkedvm | Remove-VM
+```
