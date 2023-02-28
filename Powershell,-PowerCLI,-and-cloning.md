@@ -75,3 +75,5 @@ $newvm | New-Snapshot -Name "Base"
 
 $linkedvm | Remove-VM
 ```
+
+* Link to cloner.ps1 script: [cloner.ps1](https://github.com/jwells24/Tech-Journal/blob/master/SEC-480/cloner.ps1)
