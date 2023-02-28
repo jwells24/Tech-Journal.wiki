@@ -25,3 +25,18 @@ Get-Module VMware.PowerCLI -ListAvailable
 Set-PowerCLIConfiguration -InvalidCertificateAction Ignore
 Set-PowerCLIConfiguration -Scope User -ParticipateInCEIP $false
 ```
+
+### Interacting with Vcenter from Powershell
+
+* Now, we want to interact with our vcenter object in powershell on our xubuntu-wan box. 
+
+1. Create some variables in powershell to be used, and enter powershell with the first command below. Enter your credentials to connect to the server. 
+```
+pwsh
+
+$vcenter="vcenter.jack.local"
+
+Connect-VIServer -Server $vcenter
+```
+
+2. 
