@@ -66,7 +66,7 @@ $linkedClone = "{0}.linked" -f $vm.name
 ```
 $linkedvm = New-VM -LinkedClone -Name $linkedClone -VM $vm -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $ds
 
-$newvm = New-VM -LinkedClone -Name "server.2019.gui.base" -VM $linkedvm -VMHost $vmhost -Datastore $ds
+$newvm = New-VM -Name "server.2019.gui.base" -VM $linkedvm -VMHost $vmhost -Datastore $ds
 ```
 
 6. Take a snapshot of the vm we just created using the command below. Also, removed the DC1-linked vm using the second command below.
