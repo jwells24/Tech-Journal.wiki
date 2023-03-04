@@ -1,0 +1,25 @@
+# Installing MariaDB, Creating a Cluster, and Database Redundancy
+
+* In this tech journal, we will be getting MariaDB installed on our three database servers. Then, we will cluster them together and create a virtual IP for redundancy. 
+
+### Installing MariaDB & Setting Up the cluster
+
+1. For U1, U2, and U3 (Our three Ubuntu Database servers), log into the box and change the password for champuser. Also, using netplan, get the three boxes connected to the internet. 
+
+2. Now, let's install MariaDB. Use the commands below to do this on each database server. For our purposes, answer no to the first four prompts from the final command, and yes to the last two.
+```bash
+sudo apt update
+
+sudo apt install mariadb-server
+
+sudo systemctl start mariadb.service
+
+sudo mysql_secure_installation
+```
+
+3. Now, let's configure our cluster file with galera. Access your the galera configuration file with the command below, and make sure to change the configuration file for each node to look like the file image below.
+```bash
+sudo vi /etc/mysql/mariadb.conf.d/60-galera.conf
+```
+
+![image](https://user-images.githubusercontent.com/70913875/222924283-68804879-5f95-462f-aa89-03bf10470331.png)
