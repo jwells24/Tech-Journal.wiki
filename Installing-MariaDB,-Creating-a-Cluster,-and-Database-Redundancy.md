@@ -56,3 +56,4 @@ show status like 'wsrep_cluster_size';
 
 ### Database Redundancy
 
+* For redundancy between our database servers, I am using keepalived. Here is a link to the tech journal entry which I used to setup keepalived for my database servers: [keepalived](https://github.com/jwells24/Tech-Journal/wiki/HAProxy-1-%26amp%3B-2-Configurations)
