@@ -6,9 +6,9 @@
 * Solution: Our WAN segment acts as a makeshift DMZ network for us, but I think we could improve our overall network structure to include a DMZ. A better network architecture in my eyes would be having connections from the internet first connect to our a WAN/DMZ router/firewall. In the DMZ would be boxes such as guest computers that cannot access the LAN or OPT networks. In our current configuration, accessing the xubuntu-wan box could lead enemies deeper into our networks. 
 
 **2.** 
-Problem: Use of HTTP over HTTPS
+* Problem: Use of HTTP over HTTPS
 
-Solution: In an internet environment where we were having people actually connect to our web servers, it would improve security greatly to use HTTPS. This setup would not take too long either and we already have HAProxy servers ready to deal with the increased server load from HTTPS. 
+* Solution: In an internet environment where we were having people actually connect to our web servers, it would improve security greatly to use HTTPS. This setup would not take too long either and we already have HAProxy servers ready to deal with the increased server load from HTTPS. 
 
 **3.** 
 * Problem: Lack of domains
